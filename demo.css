@@ -1,0 +1,127 @@
+header h2{
+    text-align:center;
+    height:50px;
+    width:auto;
+    background-color:#312E81;
+    color:white;
+    margin:auto;
+}
+body{
+    margin:0%;
+    padding:0%;
+}
+nav{
+    display: flex;
+    justify-content:space-around;
+    margin:auto;
+    font-size:larger;
+    color:black;
+    height:50px;
+    width:100%;
+    align-items:center;
+    margin:0;
+    padding:0;    
+}
+nav a{
+    flex:200%;
+    text-align:center;
+    border-radius:4px;
+    text-decoration:none;
+    margin:0;
+    padding:15px;
+    background-color:aquamarine;
+}
+section{
+    width:1600px;
+    margin:20px 20px;
+    
+    display:grid;
+    grid-template-columns:50% 50%;
+    gap:20px;
+}
+section div {
+    padding: 5px;
+    /*border: 1px solid #235789;*/
+    border:none;
+    margin:10px 40px ;
+    border-radius:10px;
+    background-color: #FAFAF9;
+   
+}
+
+.about h3, .project h3{
+    text-decoration:underline;
+    color:#1E3A8A;
+    text-align:center;
+}
+.about p, .project li{
+    font-size:17px;
+    margin:10px  ;
+    margin-left:40px;
+    color:rgb(53, 107, 107)
+}
+li span{
+    font-style:italic;
+    color:chocolate
+}
+table{
+    border-collapse: separate;
+    border-spacing: 10px; 
+    width: 100%;
+    border: 2px solid rgb(8, 8, 49); 
+    margin:20px;
+}
+    
+td {
+    border: 1px solid rgb(13, 2, 60); 
+    padding: 10px;
+    text-align: left;
+    font-size:16px;
+    color:rgb(53, 107, 107)
+}    
+th{
+    color:rgb(159, 25, 103);
+    font-size:17px;
+    text-decoration:underline;
+    color:rgb(53, 107, 107)
+}
+p span{
+    color:black;
+    font-weight:bold;
+}
+form{
+    display:flex;
+    flex-direction:column;
+    row-gap:10px;
+    width:35%;
+    margin:auto;
+    border:2px solid black;
+    background-color:#F5E6CA;
+    padding:20px;
+    border-radius:5px;
+    box-shadow:10px 10px 20px gray;
+}
+form input{
+    font-weight:500;
+    padding:5px;
+}
+button{
+    border-radius:20px;
+    border:none;
+    background-color:#593C1F;
+    color:white;
+    padding:10px;
+}
+footer{
+    width:auto;
+    height:50px;
+    background-color:#9ddbf0;
+    text-align:center;
+    
+    font-weight:bold;
+    padding:5px;
+    text-decoration:underline;
+    color:white;
+    margin:0;
+    margin-top:35px;
+}
